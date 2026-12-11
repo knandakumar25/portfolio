@@ -5,16 +5,34 @@
     "logo": "/logos/llamapress.png",
     "position": "Software Development & Implementation Intern",
     "type": "Internship",
-    "duration": "October 2026 - Present",
+    "duration": "October 2026 - December 2026",
     "responsibilities": [
-      "Triage bugs that users report in Leo, the company’s AI coding agent: reproduce each one in the development environment, document the steps, fix it with Claude Code, then test the fix and confirm nothing else broke.",
-      "Support Leo’s Python backend, a FastAPI service connected to large language model APIs: test endpoints, review how data moves through the service, and improve how the agent handles user requests.",
-      "Build and test small features in the Ruby on Rails web apps Leo creates for clients, check fixes in different browsers, help deploy updates, and document each technical change.",
-      "Review clients’ Excel spreadsheets, turn their logic and data into application requirements, and help build the database and screens for the web app version.",
-      "Wrote 40+ technical specifications for new features and fixes, drafted with Claude and Gemini, covering security and privacy (such as stopping users from seeing each other’s chat history), features large organizations require (user roles, activity logs, single sign-on, accessibility), and AI features (background agents, reading uploaded files, backup AI models).",
-      "Planned protections against lost work, including automatic saves and restorable versions of an app, and an upgrade to Rails 8.1 with a way to roll back if it fails."
+      "Turned supervisor requirements into 40+ detailed engineering specifications (user stories, Gherkin acceptance criteria, and risk analyses) for Leo, LlamaPress AI’s app-building agent, drafted with Claude and Gemini and handed to Claude Code for implementation across Ruby on Rails, Python/FastAPI, and Docker.",
+      "Closed critical security and access-control gaps by specifying centralized sign-in enforcement on checkpoint, Git, preview, and inbox routes (shipped in release 0.7.16), blocking whole-app export workarounds, and authoring security vulnerability research briefs and Ruby/Rails patch specs.",
+      "Designed protections against lost user work—including automatic checkpoint saves, calmer history panel messaging, clearer discard warnings, persistent undo, whole-app saved versions, and a toggle to disable auto-save—verified with regression suites confirming tests failed before fixes and passed afterward.",
+      "Specified infrastructure and upgrade tooling to migrate customer apps from Rails 7.2 to 8.1 (read-only fleet scan and one-command upgrade with rollback), pull images from a private Docker registry with Docker Hub fallback, and support PostGIS opt-in verified against live server environments.",
+      "Translated clients’ Excel spreadsheets into application requirements, database schemas, and Ruby on Rails web views, while supporting Leo’s FastAPI LLM backend and release pipeline.",
+      "Triaged user-reported bugs, regression-tested fixes across browsers, and iterated on features from feedback—including user-selected backup AI models, hidden-by-default page-comment bubbles, voice dictation with short-lived access tokens, enterprise HECVAT/SSO/WCAG accessibility specs, and UI fixes."
     ],
-    "skills": []
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Ruby on Rails",
+      "Docker",
+      "PostgreSQL",
+      "Git",
+      "GitHub",
+      "REST APIs",
+      "LLM APIs",
+      "Claude Code",
+      "Prompt Engineering",
+      "Requirements Engineering",
+      "Technical Specifications",
+      "Software Testing",
+      "Security",
+      "Accessibility (WCAG)",
+      "Amazon Web Services (AWS)"
+    ]
   },
   {
     "id": 1,
