@@ -211,8 +211,8 @@
     "imageAlt": "A teal race car rounding an elevated curve at Skyport Terminal",
     "imageFit": "contain",
     "detailsLabel": "View Details",
-    "shortDescription": "A 3D arcade kart racer set in Los Angeles in 2157, with drift boosts, shortcuts, and power-ups across 48 circuits.",
-    "description": "Axiom Force: Drift Circuit is a 3D arcade kart racer built with Unity and C# and set in Los Angeles in 2157. Chain drift boosts, take shortcuts, and use five power-ups across 48 circuits—8 Axiom Force circuits in the City and Skyline Cups plus a 40-circuit World Tour. Race personal-best ghosts in Time Trial, compete in Quick Race or 2–4 player local split-screen, or join online rooms with cloud record sync via Epic Online Services.",
+    "shortDescription": "A 3D arcade kart racer set in 2157, with drift boosts, shortcuts, and power-ups across 48 circuits.",
+    "description": "Axiom Force: Drift Circuit is a 3D arcade kart racer built with Unity and C# and set in 2157. Chain drift boosts, take shortcuts, and use five power-ups across 48 circuits—8 Axiom Force circuits in the City and Skyline Cups plus a 40-circuit World Tour. Race personal-best ghosts in Time Trial, compete in Quick Race or 2–4 player local split-screen, or join online rooms with cloud record sync via Epic Online Services.",
     "skills": ["Unity", "C#", "Game Development", "Epic Online Services", "Game Testing"],
     "contributors": [],
     "links": [
