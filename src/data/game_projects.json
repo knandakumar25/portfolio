@@ -189,8 +189,8 @@
     "image": "/photos/axiom_force_title_2d.png",
     "imageFit": "contain",
     "shortDescription": "Ongoing 2D cyber-action platformer built with Unity and C#, featuring a twelve-mission campaign and a top-down open world.",
-    "description": "Axiom Force is an ongoing 2D cyber-action platformer built with Unity (URP 2D) and C#, featuring a twelve-mission campaign and a top-down open world. It supports local and Epic Online Services cloud saves, a shared React + Vite showcase website with Epic OAuth2 sign-in, and automated Unity and .NET test suites.",
-    "skills": ["Unity", "C#", "Game Development", "React", "Epic Online Services", "Game Testing"],
+    "description": "Axiom Force is an ongoing 2D cyber-action platformer built with Unity (URP 2D) and C#, featuring a twelve-mission campaign and a top-down open world. It supports local and Epic Online Services cloud saves alongside automated Unity and .NET test suites.",
+    "skills": ["Unity", "C#", "Game Development", "Epic Online Services", "Game Testing"],
     "contributors": [],
     "links": [
       {
